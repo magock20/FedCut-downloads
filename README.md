@@ -1,2 +1,11 @@
-# FedCut-downloads
-Download FedCut for Windows x64. Portable application releases.
+# FedCut
+
+Локальный редактор коротких видео для Windows x64. Перетащите ролик, передвиньте границы фрагмента на таймлайне и экспортируйте его в MP4, WebM или GIF.
+
+## Скачать и запустить
+
+1. Скачайте [FedCut для Windows x64 (ZIP)](https://github.com/magock20/FedCut-downloads/releases/latest/download/FedCut-Windows-x64.zip).
+2. Распакуйте архив целиком в любую папку.
+3. Откройте **FedCut.exe** из распакованной папки. Для просмотра и экспорта используются библиотеки из архива.
+
+Для Windows 10 и 11 на процессорах Intel или AMD x64. Интерфейс доступен на русском, английском и китайском.
